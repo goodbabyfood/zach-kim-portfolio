@@ -1,0 +1,38 @@
+/* Keep the original academy app layout on desktop. */
+.portfolio-back{position:fixed;top:62px;left:16px;z-index:20;display:flex;align-items:center;gap:6px;background:#fffffff2;color:#1d1d1f;font:500 14px/1 -apple-system,BlinkMacSystemFont,Arial,sans-serif;min-height:44px;padding:0 18px;border-radius:30px;text-decoration:none;touch-action:manipulation}
+.portfolio-back:hover{text-decoration:underline}
+.portfolio-back svg{width:16px}
+:is(.portfolio-back,.marker-group,#summary-expand-pill,#modal-close,.onboard-hint-close,#modal-card a):focus-visible{outline:3px solid white;outline-offset:3px}
+:is(#summary-toggle,#summary-body):focus-visible{outline:3px solid white;outline-offset:-3px}
+.onboard-hint-close{position:relative}
+.onboard-hint-close:after{content:"";position:absolute;inset:50% auto auto 50%;width:44px;height:44px;transform:translate(-50%,-50%)}
+#modal-card a:not(.modal-partnership-link){color:#96ceff}
+#modal-card a:hover{color:white}
+.legend-hint{color:#6f8ea9;opacity:1}
+@media(max-width:900px){
+  #modal-card{padding:32px 22px;max-width:94vw}
+  .modal-header-row{display:flex;flex-direction:column;gap:18px;align-items:stretch}
+  .modal-city-photo-wrap{width:100%;min-width:0;flex:auto;height:160px}
+  .modal-city-photo{height:100%;width:100%;object-fit:cover}
+  .modal-grid{grid-template-columns:minmax(0,1fr);gap:24px}
+  .modal-header-left,.modal-grid>*{min-width:0}
+  .modal-tier-row,.modal-partnerships{flex-wrap:wrap}
+  .modal-city-name{font-size:clamp(34px,8vw,54px)}
+  .modal-kv-row{display:grid;grid-template-columns:1fr;gap:4px}
+  .modal-kv-value{overflow-wrap:anywhere}
+  #modal-close{width:44px;height:44px;top:8px;right:8px}
+  .summary-body{overflow:auto}
+  .summary-body table{min-width:720px}
+  #onboard-hint{bottom:128px;max-width:94vw;white-space:normal}
+  .onboard-hint-item{white-space:normal;font-size:10px;letter-spacing:1px}
+}
+@media(max-width:620px){
+  .header-title-main{font-size:15px;letter-spacing:1px;white-space:nowrap}
+  .header-title-sub{font-size:9px;letter-spacing:1px;white-space:nowrap}
+  .tier-pills,.legend-hint{display:none}
+  #legend{justify-content:space-between;gap:6px;padding-inline:10px}
+  .legend-item,.legend-count{font-size:9px;letter-spacing:.5px}
+  .onboard-hint-icon{display:none}
+  .ld-title{font-size:32px}
+  .ld-subtitle{font-size:11px;letter-spacing:1px}
+}
