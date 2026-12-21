@@ -2272,7 +2272,7 @@
     // ── RESIZE HANDLER ────────────────────────────────────────────────────────
     window.addEventListener('resize', () => {
       clearTimeout(resizeTimer);
-      resizeTimer = setTimeout(() => {
+      resizeTimer = setTimeout(() => { if (!zoomBehavior) return;
         const { w, h } = getMapDimensions();
         projection = buildProjection(w, h);
         currentTransform = d3.zoomIdentity;
@@ -2296,5 +2296,6 @@
     });
   </script>
 
-<nav aria-label="Portfolio"><a class="portfolio-back" href="/zach-kim-portfolio/#work"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12H3m7 7-7-7 7-7"/></svg> All work</a></nav><script src="../academy.js"></script></body>
+<noscript><img src="../media/academy.webp" srcset="../media/academy-small.webp 1000w, ../media/academy.webp 1440w" sizes="100vw" alt="Villarreal’s academy map with Dallas and Fort Worth selected" width="1440" height="900" fetchpriority="high"></noscript>
+    <nav aria-label="Portfolio"><a class="portfolio-back" href="/zach-kim-portfolio/#work"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12H3m7 7-7-7 7-7"/></svg> All work</a></nav><script src="../academy.js"></script></body>
 </html>
