@@ -9,10 +9,11 @@
 <meta name="theme-color" content="#ffffff">
 <link rel="preload" as="font" type="font/woff2" href="/zach-kim-portfolio/fonts/public-sans.woff2" crossorigin>
 <link rel="stylesheet" href="/zach-kim-portfolio/style.css"><script type="module" src="/zach-kim-portfolio/site.js"></script>
+<link rel="stylesheet" href="/zach-kim-portfolio/finder.css"><script type="module" src="/zach-kim-portfolio/finder.js"></script>
 </head><body><a class="skip" href="#main">Skip to content</a>
 <header><div class="bar wrap"><a class="mark" href="/zach-kim-portfolio/#home" translate="no" aria-label="ZK, Zach Kim home">ZK</a>
 <nav aria-label="Main"><a href="/zach-kim-portfolio/#work">Work</a><a href="/zach-kim-portfolio/#experience">Experience</a><a href="/zach-kim-portfolio/#about">About</a></nav>
-<a class="button contact" href="#contact">Let’s talk <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M5 5h14v14"/></svg></a></div></header>
+<a class="button contact" href="#contact">Contact me <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M5 5h14v14"/></svg></a></div></header>
 <main id="main" tabindex="-1"><section id="home" aria-label="Introduction">
   <div class="hero">
     <h1 translate="no">Zach Kim</h1>
@@ -21,43 +22,227 @@
     <a class="button explore" href="#work">Explore work <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v18m-7-7 7 7 7-7"/></svg></a>
   </div>
 </section><section id="work" aria-labelledby="work-heading">
-  <div class="wrap work-head"><h2 id="work-heading">Work</h2>
-    <div class="controls" hidden>
-      <span class="progress" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span>
-      <span class="current-project" aria-live="polite"></span>
-      <button type="button" aria-label="Previous project"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></svg></button>
-      <button type="button" aria-label="Next project"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5l7 7-7 7"/></svg></button>
-    </div>
-  </div>
-  <div class="projects wrap" tabindex="0" role="region" aria-label="Project gallery">
-    <article class="project villarreal" data-project="villarreal" style="--art:art-villarreal">
+  <div class="wrap work-head"><h2 id="work-heading">Work</h2></div>
+  <div class="projects wrap">
+    <a class="project villarreal" data-project="villarreal" style="--art:art-villarreal" href="/zach-kim-portfolio/villarreal/" aria-labelledby="title-villarreal" aria-describedby="description-villarreal">
       <div class="preview"><img src="/zach-kim-portfolio/media/academy.webp" srcset="/zach-kim-portfolio/media/academy-small.webp 1000w, /zach-kim-portfolio/media/academy.webp 1440w" sizes="(max-width:760px) 80vw, 45vw" alt="Villarreal’s academy map with Dallas and Fort Worth selected" width="1440" height="900" loading="lazy"></div>
-      <div class="caption"><p><img src="/zach-kim-portfolio/media/crest.webp" alt="Villarreal CF crest" width="273" height="340" loading="lazy">Market research & development</p><h3>Villarreal CF</h3><p>12 markets ranked for a LaLiga club</p>
-      <a class="button" href="/zach-kim-portfolio/villarreal/" aria-label="Explore the live map">Explore the live map <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M5 5h14v14"/></svg></a></div>
-    </article><article class="project day-of-giving" data-project="day-of-giving" style="--art:art-day-of-giving">
+      <h3 id="title-villarreal">Villarreal CF</h3>
+      <div class="caption" id="description-villarreal">
+        <span>Market research & development</span><strong aria-hidden="true">Villarreal CF</strong>
+        <p>12 markets ranked for a LaLiga club</p><p>I created a 100-point scoring model and built an interactive platform around it.</p>
+        <span class="button">Explore the live map <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M5 5h14v14"/></svg></span>
+      </div>
+    </a><a class="project day-of-giving" data-project="day-of-giving" style="--art:art-day-of-giving" href="/zach-kim-portfolio/day-of-giving/" aria-labelledby="title-day-of-giving" aria-describedby="description-day-of-giving">
       <div class="preview"><img src="/zach-kim-portfolio/media/studio.webp" srcset="/zach-kim-portfolio/media/studio-small.webp 720w, /zach-kim-portfolio/media/studio.webp 937w" sizes="(max-width:760px) 89vw, 50vw" alt="At the KCSU studio for Day of Giving" width="937" height="1250" loading="lazy"></div>
-      <div class="caption"><p>Fundraising & social strategy</p><h3>CSU Day of Giving</h3><p>$132,411 raised in one week</p>
-      <a class="button" href="/zach-kim-portfolio/day-of-giving/" aria-label="View CSU Day of Giving">View project <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M5 5h14v14"/></svg></a></div>
-    </article><article class="project best-of-csu" data-project="best-of-csu" style="--art:art-best-of-csu">
+      <h3 id="title-day-of-giving">CSU Day of Giving</h3>
+      <div class="caption" id="description-day-of-giving">
+        <span>Fundraising & social strategy</span><strong aria-hidden="true">CSU Day of Giving</strong>
+        <p>$132,411 raised in one week</p><p>Mia Burton and I planned a week of fundraising. I led digital strategy and social posting.</p>
+        <span class="button">View project <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M5 5h14v14"/></svg></span>
+      </div>
+    </a><a class="project best-of-csu" data-project="best-of-csu" style="--art:art-best-of-csu" href="/zach-kim-portfolio/best-of-csu/" aria-labelledby="title-best-of-csu" aria-describedby="description-best-of-csu">
       <div class="preview"><div class="ribbon"><img src="/zach-kim-portfolio/media/ribbon.webp" srcset="/zach-kim-portfolio/media/ribbon-small.webp 640w, /zach-kim-portfolio/media/ribbon.webp 883w" sizes="(max-width:760px) 55vw, 330px" alt="Best of CSU award ribbon" width="883" height="1280" loading="lazy"></div></div>
-      <div class="caption"><p><img src="/zach-kim-portfolio/media/rmsmc.webp" alt="Rocky Mountain Student Media" width="480" height="374" loading="lazy">Campaign leadership & partnerships</p><h3>Best of CSU</h3><p>165 local businesses in one campaign</p>
-      <a class="button" href="/zach-kim-portfolio/best-of-csu/" aria-label="View Best of CSU">View project <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M5 5h14v14"/></svg></a></div>
-    </article><article class="project marketing-association" data-project="marketing-association" style="--art:art-marketing-association">
+      <h3 id="title-best-of-csu">Best of CSU</h3>
+      <div class="caption" id="description-best-of-csu">
+        <span>Campaign leadership & partnerships</span><strong aria-hidden="true">Best of CSU</strong>
+        <p>165 local businesses in one campaign</p><p>Best of CSU invites students to vote for their favorite local businesses.</p>
+        <span class="button">View project <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M5 5h14v14"/></svg></span>
+      </div>
+    </a><a class="project marketing-association" data-project="marketing-association" style="--art:art-marketing-association" href="/zach-kim-portfolio/marketing-association/" aria-labelledby="title-marketing-association" aria-describedby="description-marketing-association">
       <div class="preview"><img src="/zach-kim-portfolio/media/association.webp" srcset="/zach-kim-portfolio/media/association-small.webp 1000w, /zach-kim-portfolio/media/association.webp 1250w" sizes="(max-width:760px) 89vw, 50vw" alt="Marketing Association members together after a meeting" width="1250" height="833" loading="lazy"></div>
-      <div class="caption"><p><img src="/zach-kim-portfolio/media/ma.webp" alt="Colorado State Marketing Association" width="500" height="500" loading="lazy">Events & sponsorships</p><h3>CSU Marketing Association</h3><p>8 events averaging 120 attendees</p>
-      <a class="button" href="/zach-kim-portfolio/marketing-association/" aria-label="View CSU Marketing Association">View project <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M5 5h14v14"/></svg></a></div>
-    </article><article class="project outfit-finder" data-project="outfit-finder" style="--art:art-outfit-finder">
-      <div class="preview"><div class="look"><img src="/zach-kim-portfolio/media/look.webp" alt="Isolated outfit from a streetwear photo" width="376" height="580" loading="lazy"></div></div>
-      <div class="caption"><p>AI visual search & e-commerce</p><h3>Outfit Finder</h3><p>One outfit photo, piece-by-piece search</p>
-      <a class="button" href="/zach-kim-portfolio/outfit-finder/" aria-label="View Outfit Finder">View project <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M5 5h14v14"/></svg></a></div>
-    </article>
+      <h3 id="title-marketing-association">CSU Marketing Association</h3>
+      <div class="caption" id="description-marketing-association">
+        <span>Events & sponsorships</span><strong aria-hidden="true">CSU Marketing Association</strong>
+        <p>8 events averaging 120 attendees</p><p>I co-organized 8 events with speakers from 9 Fortune 500 companies.</p>
+        <span class="button">View project <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M5 5h14v14"/></svg></span>
+      </div>
+    </a>
   </div>
   <details class="wrap process"><summary>How I built the Villarreal map</summary><p class="role">Marketing Intern · May to July 2026 · Vila-real, Spain</p><p>I grew up rooting for Villarreal from Washington. In the summer of 2026, I found myself in Spain working for the club, looking back across the Atlantic.</p>
     <div class="spain"><img src="/zach-kim-portfolio/media/internship.webp" srcset="/zach-kim-portfolio/media/internship-small.webp 1000w, /zach-kim-portfolio/media/internship.webp 1431w" sizes="(max-width:760px) 89vw, 960px" alt="Zach with a colleague beside the Villarreal crest" width="1431" height="1600" loading="lazy">
       <figure><img src="/zach-kim-portfolio/media/stadium.webp" srcset="/zach-kim-portfolio/media/stadium-small.webp 1000w, /zach-kim-portfolio/media/stadium.webp 1600w" sizes="(max-width:760px) 89vw, 960px" alt="A night match at Estadio de la Cerámica in Villarreal" width="1600" height="900" loading="lazy">
       <figcaption class="credits"><a href="https://commons.wikimedia.org/wiki/File:ESTADIO3.jpg">Estadio de la Cerámica · Frank94Rock</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a> · Resized</figcaption></figure>
     </div>
-    <p>How do you compare a city in Mexico with one in Canada or the US? I weighed youth participation, competition, facilities, economics and room to grow. I also mapped the academy networks of 9 European clubs.</p><p>The assignment was a report. I wanted leadership to be able to explore the rankings, competitors and partnerships together, so I taught myself the tools and deployed a browser-based platform on Netlify.</p><p>In a separate scouting model, I compared freshmen and seniors in women’s NCAA Division I soccer. Dallas-Fort Worth, Bradenton and Raleigh-Durham stood out as talent hubs.</p></details>
+    <p>How do you compare a city in Mexico with one in Canada or the US? I weighed youth participation, competition, facilities, economics and room to grow. I also mapped the academy networks of 9 European clubs.</p><p>The assignment was a report. I wanted leadership to be able to explore the rankings, competitors and partnerships together, so I built a browser-based platform and put it on Netlify.</p><p>In a separate scouting model, I compared freshmen and seniors in women’s NCAA Division I soccer. Dallas-Fort Worth, Bradenton and Raleigh-Durham stood out as talent hubs.</p></details>
+</section>
+<section id="independent-projects" class="wrap" aria-labelledby="independent-heading">
+  <div class="work-head"><h2 id="independent-heading">Independent Projects</h2></div>
+  <div class="finder" id="outfit">
+    <div class="of-head">
+      <div><h3>Outfit Finder</h3><p>I built a search engine that turns one outfit photo into a shopping list.</p></div>
+      <div class="of-switch" role="group" aria-label="Outfit Finder view">
+        <button aria-pressed="true" aria-controls="pieces"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 2 8l10 5 10-5-10-5ZM2 12l10 5 10-5M2 16l10 5 10-5"/></svg>Outfit map</button>
+        <button aria-pressed="false" aria-controls="models"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9h6v6H3zM15 3h6v6h-6zM15 15h6v6h-6zM9 12h3M15 6h-3v12h3"/></svg>Model map</button>
+      </div>
+    </div>
+    <div class="of-board">
+      <div id="pieces" class="of-map">
+        <svg class="of-wires" aria-hidden="true" focusable="false"></svg>
+        <div class="of-labels" aria-hidden="true"><span>Original photo</span><span>Masks</span><span>Cutouts</span><span>Similar listings</span></div>
+        <div class="of-photo"><img loading="lazy" width="736" height="1135" src="/zach-kim-portfolio/finder/photo.webp" alt="A man seated on steps wearing a navy Yankees tee over white sleeves, black trousers and white sneakers.">
+          <img loading="lazy" width="736" height="1135" src="/zach-kim-portfolio/finder/tee.webp" alt=""><img loading="lazy" width="736" height="1135" src="/zach-kim-portfolio/finder/long.webp" alt=""><img loading="lazy" width="736" height="1135" src="/zach-kim-portfolio/finder/pants.webp" alt=""><img loading="lazy" width="736" height="1135" src="/zach-kim-portfolio/finder/shoes.webp" alt="">
+          <button data-item="tee" data-to="mask-tee" data-open="Photo" aria-label="Inspect Yankees tee" style="left:56%;top:37%"></button><button data-item="long" data-to="mask-long" data-open="Photo" aria-label="Inspect Long sleeve" style="left:54%;top:47%"></button><button data-item="pants" data-to="mask-pants" data-open="Photo" aria-label="Inspect Trousers" style="left:56%;top:63%"></button><button data-item="shoes" data-to="mask-shoes" data-open="Photo" aria-label="Inspect Sneakers" style="left:47%;top:87%"></button>
+          <button class="of-peel" aria-label="Lift the tee to compare shirt layers" data-item="long" data-open="Compare"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3H3v18h6M15 3h6v18h-6M12 2v20"/></svg>Lift the tee</button>
+        </div>
+        <div class="of-row" data-item="tee">
+          <button id="mask-tee" data-to="cut-tee" data-open="Mask" class="of-node negative" aria-label="Inspect Yankees tee mask"><svg aria-hidden="true" class="of-crop" viewBox="197 307 253 187"><image width="664" height="1024" href="/zach-kim-portfolio/finder/tee-mask.webp"/></svg></button>
+          <button id="cut-tee" data-to="match-tee" data-open="Cutout" class="of-node" aria-label="Inspect Yankees tee cutout"><svg aria-hidden="true" class="of-crop" viewBox="197 307 253 187"><image width="664" height="1024" href="/zach-kim-portfolio/finder/tee.webp"/></svg><span>Yankees tee</span></button>
+          <template><figure inert data-stage="Photo">
+    <div class="of-view"><div><img loading="lazy" width="736" height="1135" src="/zach-kim-portfolio/finder/photo.webp" alt="Yankees tee in the original outfit"><i style="left:29.668674698795183%;top:29.98046875%;width:38.10240963855422%;height:18.26171875%"></i></div></div><figcaption><strong>Photo</strong>Detection box at (197, 307) on a 664 × 1,024 image</figcaption></figure><figure inert data-stage="Subject">
+    <div class="of-view"><div><img loading="lazy" width="736" height="1135" src="/zach-kim-portfolio/finder/subject.webp" alt="Person separated from the background"></div></div><figcaption><strong>Subject</strong>U²-Net separates the person from the steps.</figcaption></figure><figure inert data-stage="Crop">
+    <div class="of-view"><div><svg aria-hidden="true" class="of-crop" viewBox="197 307 253 187"><image width="664" height="1024" href="/zach-kim-portfolio/finder/photo.webp"/></svg></div></div><figcaption><strong>Crop</strong>253 × 187 pixels before background removal</figcaption></figure><figure inert data-stage="Mask">
+    <div class="of-view"><div><svg aria-hidden="true" class="of-crop" viewBox="197 307 253 187"><image width="664" height="1024" href="/zach-kim-portfolio/finder/tee-mask.webp"/></svg></div></div><figcaption><strong>Mask</strong>SAM 3 refines the outline. The mask keeps 22,872 pixels.</figcaption></figure><figure inert data-stage="Cutout">
+    <div class="of-view"><div><svg aria-hidden="true" class="of-crop" viewBox="197 307 253 187"><image width="664" height="1024" href="/zach-kim-portfolio/finder/tee.webp"/></svg></div></div><figcaption><strong>Cutout</strong>The two shirts touch along both arms. The mask follows the short sleeves and keeps the white NY lettering with the navy fabric.</figcaption></figure><figure inert data-stage="Identify">
+    <div class="of-view"><div><svg aria-hidden="true" class="of-crop" viewBox="320 391 115 138"><image width="736" height="1135" href="/zach-kim-portfolio/finder/photo.webp"/></svg></div></div><figcaption><strong>Example search</strong>“navy Yankees short sleeve tee”</figcaption></figure><figure inert data-stage="Compare listing">
+    <div class="of-view"><div><div class="of-pair"><svg aria-hidden="true" class="of-crop" viewBox="197 307 253 187"><image width="664" height="1024" href="/zach-kim-portfolio/finder/tee.webp"/></svg><img loading="lazy" width="736" height="1135" src="/zach-kim-portfolio/finder/products/tee.webp" alt="Yankees Primetime Inning Tee"></div></div></div><figcaption><strong>Compare listing</strong>FashionSigLIP compares the crop with product photos. This example was sourced separately.</figcaption></figure><figure inert data-stage="Listing">
+    <div class="of-view"><div><img loading="lazy" width="736" height="1135" src="/zach-kim-portfolio/finder/products/tee.webp" alt="Yankees Primetime Inning Tee"></div></div><figcaption><strong>Listing</strong>Nike · Yankees Primetime Inning Tee</figcaption></figure></template>
+        </div><div class="of-row" data-item="long">
+          <button id="mask-long" data-to="cut-long" data-open="Mask" class="of-node negative" aria-label="Inspect Long sleeve mask"><svg aria-hidden="true" class="of-crop" viewBox="177 398 241 143"><image width="664" height="1024" href="/zach-kim-portfolio/finder/long-mask.webp"/></svg></button>
+          <button id="cut-long" data-to="match-long" data-open="Cutout" class="of-node" aria-label="Inspect Long sleeve cutout"><svg aria-hidden="true" class="of-crop" viewBox="177 398 241 143"><image width="664" height="1024" href="/zach-kim-portfolio/finder/long.webp"/></svg><span>Long sleeve</span></button>
+          <template><figure inert data-stage="Photo">
+    <div class="of-view"><div><img loading="lazy" width="736" height="1135" src="/zach-kim-portfolio/finder/photo.webp" alt="Long sleeve in the original outfit"><i style="left:26.656626506024097%;top:38.8671875%;width:36.295180722891565%;height:13.96484375%"></i></div></div><figcaption><strong>Photo</strong>Detection box at (177, 398) on a 664 × 1,024 image</figcaption></figure><figure inert data-stage="Subject">
+    <div class="of-view"><div><img loading="lazy" width="736" height="1135" src="/zach-kim-portfolio/finder/subject.webp" alt="Person separated from the background"></div></div><figcaption><strong>Subject</strong>U²-Net separates the person from the steps.</figcaption></figure><figure inert data-stage="Crop">
+    <div class="of-view"><div><svg aria-hidden="true" class="of-crop" viewBox="177 398 241 143"><image width="664" height="1024" href="/zach-kim-portfolio/finder/photo.webp"/></svg></div></div><figcaption><strong>Crop</strong>241 × 143 pixels before background removal</figcaption></figure><figure inert data-stage="Mask">
+    <div class="of-view"><div><svg aria-hidden="true" class="of-crop" viewBox="177 398 241 143"><image width="664" height="1024" href="/zach-kim-portfolio/finder/long-mask.webp"/></svg></div></div><figcaption><strong>Mask</strong>SAM 3 refines the outline. The mask keeps 13,214 pixels.</figcaption></figure><figure inert data-stage="Cutout">
+    <div class="of-view"><div><svg aria-hidden="true" class="of-crop" viewBox="177 398 241 143"><image width="664" height="1024" href="/zach-kim-portfolio/finder/long.webp"/></svg></div></div><figcaption><strong>Cutout</strong>Only the sleeves show. The mask keeps both arms together, even where the navy tee separates them.</figcaption></figure><figure inert data-stage="Union">
+    <div class="of-view"><div><svg aria-hidden="true" class="of-crop" viewBox="177 307 273 234"><image width="664" height="1024" href="/zach-kim-portfolio/finder/union.webp"/></svg></div></div><figcaption><strong>Union</strong>The tee and sleeve masks cover 36,086 pixels together.</figcaption></figure><figure inert data-stage="Compare">
+    <div class="of-view"><div><div class="of-compare"><img loading="lazy" width="736" height="1135" src="/zach-kim-portfolio/finder/subject.webp" alt="Original layered shirts"><img loading="lazy" width="736" height="1135" src="/zach-kim-portfolio/finder/rebuilt.webp" alt="Reconstructed white shirt"><input type="range" name="reveal" aria-label="Show reconstructed shirt" value="50"></div></div></div><figcaption><strong>Compare</strong>Drag to compare the original with Gemini’s reconstruction.</figcaption></figure><figure inert data-stage="Reveal">
+    <div class="of-view"><div><svg aria-hidden="true" class="of-crop" viewBox="218 380 351 304"><image width="832" height="1283" href="/zach-kim-portfolio/finder/reveal.webp"/></svg></div></div><figcaption><strong>Reveal</strong>The reveal mask isolates the estimated long sleeve.</figcaption></figure><figure inert data-stage="Identify">
+    <div class="of-view"><div><svg aria-hidden="true" class="of-crop" viewBox="177 398 241 143"><image width="664" height="1024" href="/zach-kim-portfolio/finder/long.webp"/></svg></div></div><figcaption><strong>Example search</strong>“white crew neck long sleeve shirt”</figcaption></figure><figure inert data-stage="Compare listing">
+    <div class="of-view"><div><div class="of-pair"><svg aria-hidden="true" class="of-crop" viewBox="177 398 241 143"><image width="664" height="1024" href="/zach-kim-portfolio/finder/long.webp"/></svg><img loading="lazy" width="736" height="1135" src="/zach-kim-portfolio/finder/products/long.webp" alt="Soft Brushed Long Sleeve T-Shirt"></div></div></div><figcaption><strong>Compare listing</strong>FashionSigLIP compares the crop with product photos. This example was sourced separately.</figcaption></figure><figure inert data-stage="Listing">
+    <div class="of-view"><div><img loading="lazy" width="736" height="1135" src="/zach-kim-portfolio/finder/products/long.webp" alt="Soft Brushed Long Sleeve T-Shirt"></div></div><figcaption><strong>Listing</strong>UNIQLO · Soft Brushed Long Sleeve T-Shirt</figcaption></figure></template>
+        </div><div class="of-row" data-item="pants">
+          <button id="mask-pants" data-to="cut-pants" data-open="Mask" class="of-node negative" aria-label="Inspect Trousers mask"><svg aria-hidden="true" class="of-crop" viewBox="110 472 351 388"><image width="664" height="1024" href="/zach-kim-portfolio/finder/pants-mask.webp"/></svg></button>
+          <button id="cut-pants" data-to="match-pants" data-open="Cutout" class="of-node" aria-label="Inspect Trousers cutout"><svg aria-hidden="true" class="of-crop" viewBox="110 472 351 388"><image width="664" height="1024" href="/zach-kim-portfolio/finder/pants.webp"/></svg><span>Trousers</span></button>
+          <template><figure inert data-stage="Photo">
+    <div class="of-view"><div><img loading="lazy" width="736" height="1135" src="/zach-kim-portfolio/finder/photo.webp" alt="Trousers in the original outfit"><i style="left:16.566265060240966%;top:46.09375%;width:52.86144578313253%;height:37.890625%"></i></div></div><figcaption><strong>Photo</strong>Detection box at (110, 472) on a 664 × 1,024 image</figcaption></figure><figure inert data-stage="Subject">
+    <div class="of-view"><div><img loading="lazy" width="736" height="1135" src="/zach-kim-portfolio/finder/subject.webp" alt="Person separated from the background"></div></div><figcaption><strong>Subject</strong>U²-Net separates the person from the steps.</figcaption></figure><figure inert data-stage="Crop">
+    <div class="of-view"><div><svg aria-hidden="true" class="of-crop" viewBox="110 472 351 388"><image width="664" height="1024" href="/zach-kim-portfolio/finder/photo.webp"/></svg></div></div><figcaption><strong>Crop</strong>351 × 388 pixels before background removal</figcaption></figure><figure inert data-stage="Mask">
+    <div class="of-view"><div><svg aria-hidden="true" class="of-crop" viewBox="110 472 351 388"><image width="664" height="1024" href="/zach-kim-portfolio/finder/pants-mask.webp"/></svg></div></div><figcaption><strong>Mask</strong>SAM 3 refines the outline. The mask keeps 68,044 pixels.</figcaption></figure><figure inert data-stage="Cutout">
+    <div class="of-view"><div><svg aria-hidden="true" class="of-crop" viewBox="110 472 351 388"><image width="664" height="1024" href="/zach-kim-portfolio/finder/pants.webp"/></svg></div></div><figcaption><strong>Cutout</strong>A rectangle around both legs also picks up the steps and a hand. The pixel mask cuts around them and preserves the wide hems.</figcaption></figure><figure inert data-stage="Identify">
+    <div class="of-view"><div><svg aria-hidden="true" class="of-crop" viewBox="110 472 351 388"><image width="664" height="1024" href="/zach-kim-portfolio/finder/pants.webp"/></svg></div></div><figcaption><strong>Example search</strong>“black wide leg trousers”</figcaption></figure><figure inert data-stage="Compare listing">
+    <div class="of-view"><div><div class="of-pair"><svg aria-hidden="true" class="of-crop" viewBox="110 472 351 388"><image width="664" height="1024" href="/zach-kim-portfolio/finder/pants.webp"/></svg><img loading="lazy" width="736" height="1135" src="/zach-kim-portfolio/finder/products/pants.webp" alt="Pleated Wide Pants"></div></div></div><figcaption><strong>Compare listing</strong>FashionSigLIP compares the crop with product photos. This example was sourced separately.</figcaption></figure><figure inert data-stage="Listing">
+    <div class="of-view"><div><img loading="lazy" width="736" height="1135" src="/zach-kim-portfolio/finder/products/pants.webp" alt="Pleated Wide Pants"></div></div><figcaption><strong>Listing</strong>UNIQLO · Pleated Wide Pants</figcaption></figure></template>
+        </div><div class="of-row" data-item="shoes">
+          <button id="mask-shoes" data-to="cut-shoes" data-open="Mask" class="of-node negative" aria-label="Inspect Sneakers mask"><svg aria-hidden="true" class="of-crop" viewBox="84 815 281 113"><image width="664" height="1024" href="/zach-kim-portfolio/finder/shoes-mask.webp"/></svg></button>
+          <button id="cut-shoes" data-to="match-shoes" data-open="Cutout" class="of-node" aria-label="Inspect Sneakers cutout"><svg aria-hidden="true" class="of-crop" viewBox="84 815 281 113"><image width="664" height="1024" href="/zach-kim-portfolio/finder/shoes.webp"/></svg><span>Sneakers</span></button>
+          <template><figure inert data-stage="Photo">
+    <div class="of-view"><div><img loading="lazy" width="736" height="1135" src="/zach-kim-portfolio/finder/photo.webp" alt="Sneakers in the original outfit"><i style="left:12.650602409638553%;top:79.58984375%;width:42.31927710843373%;height:11.03515625%"></i></div></div><figcaption><strong>Photo</strong>Detection box at (84, 815) on a 664 × 1,024 image</figcaption></figure><figure inert data-stage="Subject">
+    <div class="of-view"><div><img loading="lazy" width="736" height="1135" src="/zach-kim-portfolio/finder/subject.webp" alt="Person separated from the background"></div></div><figcaption><strong>Subject</strong>U²-Net separates the person from the steps.</figcaption></figure><figure inert data-stage="Crop">
+    <div class="of-view"><div><svg aria-hidden="true" class="of-crop" viewBox="84 815 281 113"><image width="664" height="1024" href="/zach-kim-portfolio/finder/photo.webp"/></svg></div></div><figcaption><strong>Crop</strong>281 × 113 pixels before background removal</figcaption></figure><figure inert data-stage="Mask">
+    <div class="of-view"><div><svg aria-hidden="true" class="of-crop" viewBox="84 815 281 113"><image width="664" height="1024" href="/zach-kim-portfolio/finder/shoes-mask.webp"/></svg></div></div><figcaption><strong>Mask</strong>SAM 3 refines the outline. The mask keeps 9,811 pixels.</figcaption></figure><figure inert data-stage="Cutout">
+    <div class="of-view"><div><svg aria-hidden="true" class="of-crop" viewBox="84 815 281 113"><image width="664" height="1024" href="/zach-kim-portfolio/finder/shoes.webp"/></svg></div></div><figcaption><strong>Cutout</strong>Two disconnected regions form one pair. Keeping both shoes in the crop preserves the shell toes and the dark stripes visible on just one side.</figcaption></figure><figure inert data-stage="Identify">
+    <div class="of-view"><div><svg aria-hidden="true" class="of-crop" viewBox="84 815 281 113"><image width="664" height="1024" href="/zach-kim-portfolio/finder/shoes.webp"/></svg></div></div><figcaption><strong>Example search</strong>“white shell toe sneakers with black stripes”</figcaption></figure><figure inert data-stage="Compare listing">
+    <div class="of-view"><div><div class="of-pair"><svg aria-hidden="true" class="of-crop" viewBox="84 815 281 113"><image width="664" height="1024" href="/zach-kim-portfolio/finder/shoes.webp"/></svg><img loading="lazy" width="736" height="1135" src="/zach-kim-portfolio/finder/products/shoes.webp" alt="Superstar II Shoes"></div></div></div><figcaption><strong>Compare listing</strong>FashionSigLIP compares the crop with product photos. This example was sourced separately.</figcaption></figure><figure inert data-stage="Listing">
+    <div class="of-view"><div><img loading="lazy" width="736" height="1135" src="/zach-kim-portfolio/finder/products/shoes.webp" alt="Superstar II Shoes"></div></div><figcaption><strong>Listing</strong>adidas · Superstar II Shoes</figcaption></figure></template>
+        </div>
+        <div class="of-results"><strong>Similar listings</strong><a class="of-product" data-item="tee" style="grid-row:2" id="match-tee" href="https://www.mlbshop.com/new-york-yankees/mens-new-york-yankees-nike-navy-primetime-inning-t-shirt/t-14774332%2Bp-9199666794611849%2Bz-9-2169540850" target="_blank" rel="noopener noreferrer">
+    <img loading="lazy" width="736" height="1135" src="/zach-kim-portfolio/finder/products/tee.webp" alt=""><span><strong>Nike</strong><span>Yankees Primetime Inning Tee</span></span><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M5 5h14v14"/></svg></a><a class="of-product" data-item="long" style="grid-row:3" id="match-long" href="https://www.uniqlo.com/us/en/products/E450179-000/00?colorDisplayCode=00&amp;sizeDisplayCode=005" target="_blank" rel="noopener noreferrer">
+    <img loading="lazy" width="736" height="1135" src="/zach-kim-portfolio/finder/products/long.webp" alt=""><span><strong>UNIQLO</strong><span>Soft Brushed Long Sleeve T-Shirt</span></span><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M5 5h14v14"/></svg></a><a class="of-product" data-item="pants" style="grid-row:4" id="match-pants" href="https://www.uniqlo.com/us/en/products/E490583-000/00?colorDisplayCode=09" target="_blank" rel="noopener noreferrer">
+    <img loading="lazy" width="736" height="1135" src="/zach-kim-portfolio/finder/products/pants.webp" alt=""><span><strong>UNIQLO</strong><span>Pleated Wide Pants</span></span><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M5 5h14v14"/></svg></a><a class="of-product" data-item="shoes" style="grid-row:5" id="match-shoes" href="https://www.adidas.com/us/superstar-ii-shoes/IH8659.html" target="_blank" rel="noopener noreferrer">
+    <img loading="lazy" width="736" height="1135" src="/zach-kim-portfolio/finder/products/shoes.webp" alt=""><span><strong>adidas</strong><span>Superstar II Shoes</span></span><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M5 5h14v14"/></svg></a></div>
+        <div class="of-inspect" hidden role="region" aria-label="Garment details">
+          <div class="of-links"><button><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5m6-6-6 6 6 6"/></svg>All listings</button><a target="_blank" rel="noopener noreferrer">View item <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M5 5h14v14"/></svg></a></div>
+          <div class="of-display"></div>
+          <div class="of-controls">
+            <button class="of-play" aria-label="Play steps"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 4v16l12-8Z"/></svg><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8 5v14M16 5v14"/></svg></button>
+            <input type="range" min="0" value="0" aria-label="Search step">
+            <span aria-hidden="true"></span>
+            <button aria-label="Previous step"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></svg></button>
+            <button aria-label="Next step"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5l7 7-7 7"/></svg></button>
+          </div>
+        </div>
+      </div>
+      <div id="models" class="of-map" hidden>
+        <svg class="of-wires" aria-hidden="true" focusable="false"></svg>
+        <div class="of-branch">
+          <button id="model-input" data-to="model-person model-parse model-describe model-vision" data-open="model" class="of-model">
+            <span class="of-thumb "><img loading="lazy" width="736" height="1135" src="/zach-kim-portfolio/finder/photo.webp" alt=""></span>
+            <span><strong>Source photo</strong>736 × 1,135</span>
+            <template><figure><div class="of-view "><div><img loading="lazy" width="736" height="1135" src="/zach-kim-portfolio/finder/photo.webp" alt=""></div></div><figcaption>736 × 1,135</figcaption></figure><h4>Source photo</h4><p>One photo starts several jobs. A silhouette separates the person from the steps, a clothes parser locates garments, and two more paths look for descriptions and brand clues.</p></template>
+          </button></div><div class="of-branch">
+          <button id="model-person" data-to="model-sam" data-open="model" class="of-model">
+            <span class="of-thumb "><img loading="lazy" width="736" height="1135" src="/zach-kim-portfolio/finder/subject.webp" alt=""></span>
+            <span><strong>U²-Net</strong>Person cutout</span>
+            <template><figure><div class="of-view "><div><img loading="lazy" width="736" height="1135" src="/zach-kim-portfolio/finder/subject.webp" alt=""></div></div><figcaption>Person cutout</figcaption></figure><h4>U²-Net</h4><p>The rembg human segmentation model (u2net_human_seg) separates the seated figure from the railings and steps. The silhouette gives the garment masks a boundary.</p></template>
+          </button>
+          <button id="model-parse" data-to="model-sam model-layers" data-open="model" class="of-model">
+            <span class="of-thumb negative"><svg aria-hidden="true" class="of-crop" viewBox="110 472 351 388"><image width="664" height="1024" href="/zach-kim-portfolio/finder/pants-mask.webp"/></svg></span>
+            <span><strong>SegFormer B2</strong>Clothing regions</span>
+            <template><figure><div class="of-view negative"><div><svg aria-hidden="true" class="of-crop" viewBox="110 472 351 388"><image width="664" height="1024" href="/zach-kim-portfolio/finder/pants-mask.webp"/></svg></div></div><figcaption>Clothing regions</figcaption></figure><h4>SegFormer B2</h4><p>SegFormer B2 Clothes assigns a clothing category to each pixel. It can group both shirts as upper clothes, so the finder also checks how many layers are visible.</p></template>
+          </button>
+          <button id="model-describe" data-to="model-layers model-query" data-open="model" class="of-model">
+            <span class="of-thumb "><svg aria-hidden="true" class="of-crop" viewBox="197 307 253 187"><image width="664" height="1024" href="/zach-kim-portfolio/finder/tee.webp"/></svg></span>
+            <span><strong>Claude Sonnet 4.6</strong>Garment details</span>
+            <template><figure><div class="of-view "><div><svg aria-hidden="true" class="of-crop" viewBox="197 307 253 187"><image width="664" height="1024" href="/zach-kim-portfolio/finder/tee.webp"/></svg></div></div><figcaption>Garment details</figcaption></figure><h4>Claude Sonnet 4.6</h4><p>Sonnet describes each garment, including its color, cut and position. The finder matches those descriptions to image regions and checks for clothing hidden under another piece.</p></template>
+          </button>
+          <button id="model-vision" data-to="model-query" data-open="model" class="of-model">
+            <span class="of-thumb "><svg aria-hidden="true" class="of-crop" viewBox="320 391 115 138"><image width="736" height="1135" href="/zach-kim-portfolio/finder/photo.webp"/></svg></span>
+            <span><strong>Google Vision</strong>Logos & text</span>
+            <template><figure><div class="of-view "><div><svg aria-hidden="true" class="of-crop" viewBox="320 391 115 138"><image width="736" height="1135" href="/zach-kim-portfolio/finder/photo.webp"/></svg></div></div><figcaption>Logos & text</figcaption></figure><h4>Google Vision</h4><p>Logo detection and optical character recognition look for brand evidence. A partial mark like the NY on this shirt can help narrow a search, but it cannot establish the exact product.</p></template>
+          </button></div><div class="of-branch">
+          <button id="model-sam" data-to="model-crop" data-open="model" class="of-model">
+            <span class="of-thumb negative"><svg aria-hidden="true" class="of-crop" viewBox="197 307 253 187"><image width="664" height="1024" href="/zach-kim-portfolio/finder/tee-mask.webp"/></svg></span>
+            <span><strong>SAM 3</strong>Mask refinement</span>
+            <template><figure><div class="of-view negative"><div><svg aria-hidden="true" class="of-crop" viewBox="197 307 253 187"><image width="664" height="1024" href="/zach-kim-portfolio/finder/tee-mask.webp"/></svg></div></div><figcaption>Mask refinement</figcaption></figure><h4>SAM 3</h4><p>Meta’s Segment Anything Model 3 uses garment prompts to refine the outlines. The finder checks overlap with the original regions and can keep the parser’s mask if refinement fails.</p></template>
+          </button>
+          <button id="model-layers" data-to="model-crop model-reveal" data-open="model" class="of-model">
+            <span class="of-thumb "><svg aria-hidden="true" class="of-crop" viewBox="399 514 55 40"><image width="664" height="1024" href="/zach-kim-portfolio/finder/fragment.webp"/></svg></span>
+            <span><strong>Claude Haiku 4.5</strong>Layer check</span>
+            <template><figure><div class="of-view "><div><img loading="lazy" width="736" height="1135" src="/zach-kim-portfolio/finder/photo.webp" alt="Detection at the right hip"><i style="left:60.1%;top:50.2%;width:8.28%;height:3.91%"></i></div></div><figcaption>Layer check</figcaption></figure><h4>Claude Haiku 4.5</h4><p>Haiku checks for overlapping shirts. Geometry checks also guard against spurious pieces. This saved run includes a 1,185-pixel patch labeled “wrap skirt” near the hip. It looks like part of the trousers, so I left it out of the shopping results.</p></template>
+          </button>
+          <button id="model-query" data-to="model-terms" data-open="model" class="of-model">
+            <span class="of-thumb "><svg aria-hidden="true" class="of-crop" viewBox="197 307 253 187"><image width="664" height="1024" href="/zach-kim-portfolio/finder/tee.webp"/></svg></span>
+            <span><strong>Claude Haiku 4.5</strong>Search terms</span>
+            <template><figure><div class="of-view "><div><svg aria-hidden="true" class="of-crop" viewBox="197 307 253 187"><image width="664" height="1024" href="/zach-kim-portfolio/finder/tee.webp"/></svg></div></div><figcaption>Search terms</figcaption></figure><h4>Claude Haiku 4.5</h4><p>Haiku can enrich descriptions and clean up product names. The search combines garment type, cut, color and supported brand clues, so a detail on one piece stays out of the other queries.</p></template>
+          </button></div><div class="of-branch">
+          <button id="model-crop" data-to="model-classify model-lens" data-open="model" class="of-model">
+            <span class="of-thumb "><svg aria-hidden="true" class="of-crop" viewBox="110 472 351 388"><image width="664" height="1024" href="/zach-kim-portfolio/finder/pants.webp"/></svg></span>
+            <span><strong>Crop & color</strong>Four cutouts</span>
+            <template><figure><div class="of-view "><div><svg aria-hidden="true" class="of-crop" viewBox="110 472 351 388"><image width="664" height="1024" href="/zach-kim-portfolio/finder/pants.webp"/></svg></div></div><figcaption>Four cutouts</figcaption></figure><h4>Crop & color</h4><p>A tight box bounds each region. The mask removes the rest of the scene. Color clustering estimates the fabric’s dominant shade from the pixels inside the mask.</p></template>
+          </button>
+          <button id="model-reveal" data-to="model-classify model-lens" data-open="model" class="of-model">
+            <span class="of-thumb "><img loading="lazy" width="736" height="1135" src="/zach-kim-portfolio/finder/rebuilt.webp" alt=""></span>
+            <span><strong>Gemini 3.1 Flash Image</strong>Hidden layer</span>
+            <template><figure><div class="of-view "><div><img loading="lazy" width="736" height="1135" src="/zach-kim-portfolio/finder/rebuilt.webp" alt=""></div></div><figcaption>Hidden layer</figcaption></figure><h4>Gemini 3.1 Flash Image</h4><p>For the partially visible shirt, the two masks cover 36,086 pixels together. Gemini fills the hidden area and the reveal mask isolates a plausible long sleeve. Fully visible garments skip this step.</p></template>
+          </button>
+          <button id="model-terms" data-to="model-lens model-shop" data-open="model" class="of-model">
+            <span class="of-thumb "><svg aria-hidden="true" class="of-crop" viewBox="320 391 115 138"><image width="736" height="1135" href="/zach-kim-portfolio/finder/photo.webp"/></svg></span>
+            <span><strong>Search query</strong>Text fallback</span>
+            <template><figure><div class="of-view "><div><svg aria-hidden="true" class="of-crop" viewBox="320 391 115 138"><image width="736" height="1135" href="/zach-kim-portfolio/finder/photo.webp"/></svg></div></div><figcaption>Text fallback</figcaption></figure><h4>Search query</h4><p>If a visual result is weak or unavailable, garment attributes still give the finder a text query. For this top, a useful starting point is “navy New York Yankees short sleeve tee”.</p></template>
+          </button></div><div class="of-branch">
+          <button id="model-classify" data-to="model-rank" data-open="model" class="of-model">
+            <span class="of-thumb "><svg aria-hidden="true" class="of-crop" viewBox="218 380 351 304"><image width="832" height="1283" href="/zach-kim-portfolio/finder/reveal.webp"/></svg></span>
+            <span><strong>FashionSigLIP</strong>Visual cues</span>
+            <template><figure><div class="of-view "><div><svg aria-hidden="true" class="of-crop" viewBox="218 380 351 304"><image width="832" height="1283" href="/zach-kim-portfolio/finder/reveal.webp"/></svg></div></div><figcaption>Visual cues</figcaption></figure><h4>FashionSigLIP</h4><p>Marqo FashionSigLIP compares the garment crop with text descriptions to check attributes. For partially hidden clothing, the visible evidence and the generated view have different levels of certainty.</p></template>
+          </button>
+          <button id="model-lens" data-to="model-shop" data-open="model" class="of-model">
+            <span class="of-thumb "><svg aria-hidden="true" class="of-crop" viewBox="84 815 281 113"><image width="664" height="1024" href="/zach-kim-portfolio/finder/shoes.webp"/></svg></span>
+            <span><strong>Google Lens</strong>Visual search</span>
+            <template><figure><div class="of-view "><div><svg aria-hidden="true" class="of-crop" viewBox="84 815 281 113"><image width="664" height="1024" href="/zach-kim-portfolio/finder/shoes.webp"/></svg></div></div><figcaption>Visual search</figcaption></figure><h4>Google Lens</h4><p>SerpApi sends a garment image to Google Lens. The finder looks for recurring phrases in the results, rejects incompatible garment types and checks brand claims before searching marketplaces.</p></template>
+          </button></div><div class="of-branch">
+          <button id="model-rank" data-to="" data-open="model" class="of-model">
+            <span class="of-thumb "><img loading="lazy" width="736" height="1135" src="/zach-kim-portfolio/finder/products/shoes.webp" alt=""></span>
+            <span><strong>FashionSigLIP</strong>Rank matches</span>
+            <template><figure><div class="of-view "><div><img loading="lazy" width="736" height="1135" src="/zach-kim-portfolio/finder/products/shoes.webp" alt=""></div></div><figcaption>Rank matches</figcaption></figure><h4>FashionSigLIP</h4><p>The ranking pass compares listing photos with the reference crop, checks color and chooses the most useful product view. The saved outfit has no archived rankings. The four examples here were researched separately.</p></template>
+          </button>
+          <button id="model-shop" data-to="model-rank" data-open="model" class="of-model">
+            <span class="of-thumb "><img loading="lazy" width="736" height="1135" src="/zach-kim-portfolio/finder/products/tee.webp" alt=""></span>
+            <span><strong>Amazon & eBay</strong>Find listings</span>
+            <template><figure><div class="of-view "><div><img loading="lazy" width="736" height="1135" src="/zach-kim-portfolio/finder/products/tee.webp" alt=""></div></div><figcaption>Find listings</figcaption></figure><h4>Amazon & eBay</h4><p>Marketplace searches use the garment description and available visual clues. The eBay path resolves categories and filters for options such as size, condition and color before ranking.</p></template>
+          </button></div>
+      </div>
+      <div class="of-foot"><p>Select any garment, mask or cutout to see the steps.</p><p>Similar items sourced separately for this saved outfit.</p></div>
+    </div>
+    <aside class="of-info" hidden aria-labelledby="of-title">
+      <div class="of-model-detail">
+        <button class="of-close" aria-label="Close inspector"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 5l14 14M19 5 5 19"/></svg></button>
+        <div class="of-example"></div>
+        <div class="of-detail" aria-live="polite"></div>
+      </div>
+    </aside>
+  </div>
+  <a class="finder-story" href="/zach-kim-portfolio/outfit-finder/">Read the project story <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M5 5h14v14"/></svg></a>
 </section>
 <section id="experience" class="wrap"><h2>Experience</h2>
   <details open>
@@ -85,28 +270,36 @@
   <p>I led a team of 31 promoting 5 campus concerts at Colorado State. Together the shows drew more than 5,000 people.</p>
   <div class="photos" tabindex="0" role="region" aria-label="Goose concert photographs">
     <button type="button" class="concert-cover" aria-label="Browse Goose concert photos">
-      <img src="/zach-kim-portfolio/media/goose-stage.webp" srcset="/zach-kim-portfolio/media/goose-stage-small.webp 1000w, /zach-kim-portfolio/media/goose-stage.webp 1600w" sizes="40vw" alt="Goose performing under purple and white beams" width="1600" height="983" loading="lazy"><img src="/zach-kim-portfolio/media/goose-crowd.webp" srcset="/zach-kim-portfolio/media/goose-crowd-small.webp 1000w, /zach-kim-portfolio/media/goose-crowd.webp 1600w" sizes="40vw" alt="The front row singing along at the barricade" width="1600" height="954" loading="lazy"><img src="/zach-kim-portfolio/media/poster.webp" alt="Goose concert poster at Colorado State University" width="590" height="784" loading="lazy">
+      <img src="/zach-kim-portfolio/media/goose-stage.webp" srcset="/zach-kim-portfolio/media/goose-stage-small.webp 1000w, /zach-kim-portfolio/media/goose-stage.webp 1600w" sizes="40vw" alt="Goose performing under purple and white beams" width="1600" height="983" loading="lazy"><img src="/zach-kim-portfolio/media/goose-fans.webp" srcset="/zach-kim-portfolio/media/goose-fans-small.webp 1000w, /zach-kim-portfolio/media/goose-fans.webp 1600w" sizes="60vw" alt="Fans gathering on the CSU lawn before the show" width="1600" height="900" loading="lazy"><img src="/zach-kim-portfolio/media/poster.webp" alt="Goose concert poster at Colorado State University" width="590" height="784" loading="lazy">
     </button>
     <div><img src="/zach-kim-portfolio/media/goose-stage.webp" srcset="/zach-kim-portfolio/media/goose-stage-small.webp 1000w, /zach-kim-portfolio/media/goose-stage.webp 1600w" sizes="(max-width:1440px) 89vw, 1240px" alt="Goose performing under purple and white beams" width="1600" height="983" loading="lazy"></div><div><img src="/zach-kim-portfolio/media/goose-fans.webp" srcset="/zach-kim-portfolio/media/goose-fans-small.webp 1000w, /zach-kim-portfolio/media/goose-fans.webp 1600w" sizes="(max-width:1440px) 89vw, 1240px" alt="Fans gathering on the CSU lawn before the show" width="1600" height="900" loading="lazy"></div><div><img src="/zach-kim-portfolio/media/goose-keys.webp" srcset="/zach-kim-portfolio/media/goose-keys-small.webp 1000w, /zach-kim-portfolio/media/goose-keys.webp 1600w" sizes="(max-width:1440px) 89vw, 1240px" alt="Keyboard player smiling under blue lights" width="1600" height="970" loading="lazy"></div><div><img src="/zach-kim-portfolio/media/goose-crowd.webp" srcset="/zach-kim-portfolio/media/goose-crowd-small.webp 1000w, /zach-kim-portfolio/media/goose-crowd.webp 1600w" sizes="(max-width:1440px) 89vw, 1240px" alt="The front row singing along at the barricade" width="1600" height="954" loading="lazy"></div><div><img src="/zach-kim-portfolio/media/goose-lights.webp" alt="A wash of yellow and violet light across the stage" width="870" height="906" loading="lazy"></div><div><img src="/zach-kim-portfolio/media/goose-guitar.webp" srcset="/zach-kim-portfolio/media/goose-guitar-small.webp 1000w, /zach-kim-portfolio/media/goose-guitar.webp 1600w" sizes="(max-width:1440px) 89vw, 1240px" alt="Guitar solo in front of the stage lights" width="1600" height="1050" loading="lazy"></div><div><img src="/zach-kim-portfolio/media/goose-night.webp" srcset="/zach-kim-portfolio/media/goose-night-small.webp 1000w, /zach-kim-portfolio/media/goose-night.webp 1600w" sizes="(max-width:1440px) 89vw, 1240px" alt="Goose on stage seen from the back of the crowd" width="1600" height="1200" loading="lazy"></div><div><img src="/zach-kim-portfolio/media/goose-finale.webp" srcset="/zach-kim-portfolio/media/goose-finale-small.webp 1000w, /zach-kim-portfolio/media/goose-finale.webp 1600w" sizes="(max-width:1440px) 89vw, 1240px" alt="Band members waving to the audience" width="1600" height="1167" loading="lazy"></div>
   </div>
   <p class="credits">Goose at CSU · October 7, 2023 · Photos from Grateful Web, CSU Source and Storm Sound</p>
 </article>
 </section>
-<section id="about" class="wrap split">
-    <div class="portrait">
-      <img src="/zach-kim-portfolio/media/zach.webp" srcset="/zach-kim-portfolio/media/zach-small.webp 900w, /zach-kim-portfolio/media/zach.webp 1140w" sizes="(max-width:760px) 400px, 36vw" alt="Zach Kim" width="1140" height="1365" loading="lazy">
-    </div>
-  <div><h2>About me</h2><p>I grew up in Bellevue, Washington, and spent more than a decade in music. At Colorado State, that turned into promoting concerts. Then I followed my mom, a psychologist, into the study of human behavior.</p><p>Psychology shapes the way I work. Before I write a post or pitch a partner, I ask what would make someone care enough to act.</p><p>I taught myself to code so I could build the tools I wanted to use. Lately, that’s meant turning my interest in streetwear into a visual search engine. I’m also developing Mood Swings, a series pairing outfits and fragrances with the weather.</p>
-  <p>I’m based in Fort Collins, Colorado. I speak English and professional Spanish (DELE B2).</p><a class="button" download="Zach-Kim-Resume.pdf" href="/zach-kim-portfolio/resume-web.pdf">Résumé (PDF) <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg></a></div>
+<section id="about" class="wrap"><h2>About me</h2>
+  <div class="about-pair">
+    <img src="/zach-kim-portfolio/media/headshot.webp" alt="Zach Kim in a navy blazer in front of a red stone wall" width="1140" height="1365" loading="lazy">
+    <a class="resume-page" href="/zach-kim-portfolio/resume-web.pdf" aria-label="Zach Kim’s resume" aria-haspopup="dialog"><img src="/zach-kim-portfolio/media/resume.webp" alt="" width="1800" height="2330" loading="lazy"></a>
+  </div>
+  <div class="bio"><p>I grew up in Bellevue, Washington, and spent more than a decade in music. At Colorado State, that turned into promoting concerts. Then I followed my mom, a psychologist, into the study of human behavior.</p><p>Psychology shapes the way I work. Before I write a post or pitch a partner, I ask what would make someone care enough to act.</p><p>I like building the tools I want to use. Lately, that’s meant turning my interest in streetwear into a visual search engine. I’m also developing Mood Swings, a series pairing outfits and fragrances with the weather.</p>
+  <p>I’m based in Fort Collins, Colorado. I speak English and professional Spanish (DELE B2).</p></div>
+  <dialog class="resume-dialog" aria-label="Zach Kim’s resume">
+    <div class="resume-bar"><a class="button resume-download" href="/zach-kim-portfolio/resume-web.pdf" download="Zach-Kim-Resume.pdf">Download PDF <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg></a><button type="button" aria-label="Close resume"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 6l12 12M18 6 6 18"/></svg></button></div>
+    <div class="resume-scroll" tabindex="0" role="region" aria-label="Resume page"><img src="/zach-kim-portfolio/media/resume.webp" alt="Resume of Zachary Kim. The PDF download has selectable text." width="1800" height="2330" loading="lazy"></div>
+  </dialog>
 </section>
 <section class="wrap skills"><h2>Education & skills</h2>
   <dl><dt>Colorado State University</dt><dd>B.S. Psychology, expected May 2027 · 3.93 GPA · Dean’s List · Cum laude</dd>
   <dt>Marketing</dt><dd>Social strategy, partnerships, event promotion, fundraising and market research</dd>
-  <dt>Tools</dt><dd>Excel, Salesforce, Vanillasoft, Asana, Python, JavaScript, Next.js, FastAPI and Supabase</dd></dl>
+  <dt>Tools</dt><dd>Excel, Salesforce, Vanillasoft and Asana</dd></dl>
 </section></main>
 <footer id="contact" class="wrap">
-  <h2>Let’s talk</h2>
+  <h2>Contact me</h2>
   <p>I’m looking for a digital marketing role in New York City after I graduate in May 2027.</p>
   <a class="email" href="mailto:zachkimofficial@gmail.com">zachkimofficial@gmail.com <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M5 5h14v14"/></svg></a>
-  <div><a href="https://www.linkedin.com/in/zachary-kim-a444b1276/">LinkedIn <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M5 5h14v14"/></svg></a><a class="button" download="Zach-Kim-Resume.pdf" href="/zach-kim-portfolio/resume-web.pdf">Résumé (PDF) <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg></a><a href="#main">Back to top <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21V3m-7 7 7-7 7 7"/></svg></a></div>
+  <div><a href="https://www.linkedin.com/in/zachary-kim-a444b1276/">LinkedIn <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M5 5h14v14"/></svg></a><span class="resume-actions">
+  <a class="button" href="/zach-kim-portfolio/resume-web.pdf" target="_blank" rel="noopener" aria-label="Preview resume (PDF, opens in a new tab)">Preview resume <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M5 5h14v14"/></svg></a>
+  <a class="button resume-download" href="/zach-kim-portfolio/resume-web.pdf" download="Zach-Kim-Resume.pdf">Download PDF <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg></a>
+</span><a href="#main">Back to top <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21V3m-7 7 7-7 7 7"/></svg></a></div>
 </footer></body></html>

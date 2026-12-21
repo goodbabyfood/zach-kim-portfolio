@@ -15,50 +15,54 @@ addEventListener('scroll',trackSection,{passive:true})
 
 const gallery=document.querySelector('.projects')
 if(gallery){
-  const controls=document.querySelector('.controls')
-  const [previous,next]=controls.querySelectorAll('button')
   const cards=[...gallery.children]
-  const reduced=matchMedia('(prefers-reduced-motion: reduce)')
-  let index=0
+  function select(current){
+    for(const card of cards) card.classList.toggle('active',card===current)
+  }
   const initial=new URL(location.href).searchParams.get('project')
-  function select(i){
-    index=i
-    controls.querySelector('.current-project').textContent=cards[i].querySelector('h3').textContent+' · '+(i+1)+' of '+cards.length
-    controls.querySelectorAll('i').forEach((dot,j)=>dot.classList.toggle('active',j===i))
-    previous.setAttribute('aria-disabled',i===0)
-    next.setAttribute('aria-disabled',i===cards.length-1)
-    cards.forEach((card,j)=>card.inert=j!==i)
-    document.querySelector('.process').hidden=i!==0
-    const url=new URL(location.href)
-    if(i) url.searchParams.set('project',cards[i].dataset.project)
-    else url.searchParams.delete('project')
-    if(url.href!==location.href) history.replaceState(history.state,'',url)
-  }
-  function go(i,instant=false){
-    if(!cards[i]) return
-    const focused=gallery.contains(document.activeElement) && gallery!==document.activeElement
-    select(i)
-    const left=cards[i].offsetLeft-cards[0].offsetLeft
-    gallery.scrollTo({left,behavior:instant || reduced.matches?'instant':'smooth'})
-    if(focused) cards[i].querySelector('a').focus({preventScroll:true})
-  }
-  previous.onclick=()=>go(index-1)
-  next.onclick=()=>go(index+1)
-  gallery.closest('section').addEventListener('keydown',event=>{
-    if(!['ArrowLeft','ArrowRight'].includes(event.key) || event.altKey || event.metaKey || event.ctrlKey) return
-    event.preventDefault()
-    go(index+(event.key==='ArrowLeft'?-1:1))
+  select(cards.find(card=>card.dataset.project===initial))
+  cards.forEach((card,i)=>{
+    card.onpointermove=event=>{
+      if(event.pointerType==='mouse' && !card.classList.contains('active')) select(card)
+    }
+    card.onfocus=()=>{
+      if(card.matches(':focus-visible')) select(card)
+    }
+    card.onclick=event=>{
+      if(event.detail && !card.classList.contains('active') && !event.metaKey && !event.ctrlKey){
+        event.preventDefault()
+        select(card)
+      }
+    }
+    card.onkeydown=event=>{
+      if(event.altKey || event.metaKey || event.ctrlKey) return
+      if(event.key==='Escape') select(null)
+      if(!['ArrowLeft','ArrowRight'].includes(event.key)) return
+      event.preventDefault()
+      cards[i+(event.key==='ArrowLeft'?-1:1)]?.focus()
+    }
   })
-  let settle
-  gallery.addEventListener('scroll',()=>{
-    clearTimeout(settle)
-    settle=setTimeout(()=>{
-      const i=Math.round(gallery.scrollLeft/(cards[1].offsetLeft-cards[0].offsetLeft))
-      if(cards[i] && i!==index) select(i)
-    },90)
-  },{passive:true})
-  controls.hidden=false
-  go(Math.max(0,cards.findIndex(card=>card.dataset.project===initial)),true)
+  gallery.onpointerleave=event=>{
+    if(event.pointerType==='mouse') select(gallery.querySelector(':focus-visible'))
+  }
+  gallery.onfocusout=event=>{
+    if(!gallery.contains(event.relatedTarget)) select(null)
+  }
+  document.addEventListener('pointerdown',event=>{
+    if(!gallery.contains(event.target)) select(null)
+  })
+}
+
+const motion=matchMedia('(prefers-reduced-motion: no-preference)')
+for(const area of document.querySelectorAll('.hero,.projects')){
+  area.addEventListener('pointermove',event=>{
+    if(!motion.matches || event.pointerType!=='mouse') return
+    const rect=area.getBoundingClientRect()
+    const x=((event.clientX-rect.left)/rect.width-.5)*16
+    const y=((event.clientY-rect.top)/rect.height-.5)*10
+    area.style.setProperty('--shift',`translate(${x}px,${y}px)`)
+  })
+  area.addEventListener('pointerleave',()=>area.style.removeProperty('--shift'))
 }
 
 const photos=document.querySelector('.photos')
@@ -89,13 +93,34 @@ if(photos){
   new ResizeObserver(limits).observe(photos)
 }
 
+const page=document.querySelector('.resume-page')
+if(page){
+  const dialog=document.querySelector('.resume-dialog')
+  const scroller=dialog.querySelector('.resume-scroll')
+  const sheet=scroller.querySelector('img')
+  page.onclick=event=>{
+    if(event.metaKey || event.ctrlKey || event.shiftKey) return
+    event.preventDefault()
+    const from=page.getBoundingClientRect()
+    dialog.showModal()
+    scroller.scrollTo(0,0)
+    scroller.focus({focusVisible:false})
+    if(!motion.matches) return
+    const to=sheet.getBoundingClientRect()
+    sheet.animate([{transform:`translate(${from.left-to.left}px,${from.top-to.top}px) scale(${from.width/to.width})`},{transform:'none'}],{duration:380,easing:'cubic-bezier(.22,.75,.2,1)'})
+  }
+  dialog.onclick=event=>{
+    if(event.target!==sheet && !event.target.closest('a')) dialog.close()
+  }
+}
+
 for(const image of document.querySelectorAll('img[alt=""]')){
   const hide=()=>{image.style.visibility='hidden'}
   if(image.complete && !image.naturalWidth) hide()
   image.addEventListener('error',hide)
 }
 
-const media='.preview,.caption img,.case-head>:last-child,.study>img,.gallery>*,.meetings img,.photos>div img,.concert-cover img,.spain img,.campus img,.garment'
+const media='.case-head>:last-child,.study>img,.gallery>*,.meetings img,.photos>div img,.concert-cover img,.spain img,.campus img'
 const assets=document.querySelectorAll(media)
 for(const asset of assets) asset.classList.add('job-media')
 if(!CSS.supports('animation-timeline: view()')){
@@ -104,11 +129,3 @@ if(!CSS.supports('animation-timeline: view()')){
   },{rootMargin:'-5% 0px',threshold:0})
   for(const asset of assets) observer.observe(asset)
 }
-
-const pieces=document.querySelectorAll('[name=piece]')
-const buttons=document.querySelectorAll('.garment button')
-pieces.forEach((piece,i)=>{
-  piece.onchange=()=>buttons.forEach((b,j)=>b.classList.toggle('active',pieces[j].checked))
-  buttons[i].onclick=()=>piece.click()
-})
-if(pieces.length) pieces[0].onchange()
