@@ -1,4 +1,4 @@
-const lenis=window.Lenis?new Lenis({autoRaf:true,anchors:true,smoothKeyboard:true,stopInertiaOnNavigate:true}):null
+const lenis=window.Lenis?new Lenis({lerp:.2,autoRaf:true,anchors:true,smoothKeyboard:true,stopInertiaOnNavigate:true}):null
 const header=document.querySelector('header')
 const links=[...document.querySelectorAll('nav a')]
 const sections=links.map(a=>document.querySelector(a.hash))
@@ -18,14 +18,14 @@ const motion=matchMedia('(prefers-reduced-motion: no-preference)')
 const clamp=value=>Math.max(0,Math.min(1,value))
 
 // Keep velocity on retarget. Short integration steps give the same damping at 60 and 120 Hz.
-function spring(value,paint,speed=22){
+function spring(value,paint,speed=22,damping=1.68){
   let target=value,velocity=0,frame,last
   function tick(now){
     let remaining=Math.min((now-last)/1000,.064)
     last=now
     while(remaining>0){
       const dt=Math.min(remaining,1/240)
-      velocity+=((target-value)*speed*speed-1.68*speed*velocity)*dt
+      velocity+=((target-value)*speed*speed-damping*speed*velocity)*dt
       value+=velocity*dt
       remaining-=dt
     }
@@ -53,17 +53,20 @@ function spring(value,paint,speed=22){
 
 const gallery=document.querySelector('.projects')
 if(gallery){
-  const cards=[...gallery.children]
-  const compact=spring(0,value=>gallery.style.setProperty('--compact',clamp(value)),19)
+  const cards=[...gallery.querySelectorAll('.project')]
+  const build=gallery.querySelector('.build')
+  const story=build.querySelector('details')
+  const club=build.previousElementSibling
   const expand=cards.map(card=>spring(0,value=>{
     card.style.setProperty('--open',clamp(value))
     card.style.setProperty('--track',clamp(value)+'fr')
-  },19))
+    if(card===club) build.style.setProperty('--track',clamp(value)+'fr')
+  },11,2))
   function select(current,instant=false){
-    compact(current?1:0,instant)
     cards.forEach((card,i)=>{
       card.classList.toggle('active',card===current)
-      expand[i](card===current?1:0,instant)
+      if(card!==current) card.classList.remove('picked')
+      expand[i](card===current || card===club && story.open?1:0,instant)
     })
   }
   const initial=history.state?.project || new URL(location.href).searchParams.get('project')
@@ -83,6 +86,7 @@ if(gallery){
       if(event.detail && !card.classList.contains('active')){
         event.preventDefault()
         select(card)
+        card.classList.add('picked')
       }else{
         // Restore the same card before the browser snapshots Back, even without bfcache.
         history.replaceState({...history.state,project:card.dataset.project},'')
@@ -95,6 +99,9 @@ if(gallery){
       event.preventDefault()
       cards[i+(event.key==='ArrowLeft'?-1:1)]?.focus()
     }
+  })
+  story.addEventListener('toggle',()=>{
+    if(!story.open) select(club.parentElement.matches(':hover,:focus-within')?club:null)
   })
   gallery.onpointerleave=event=>{
     if(event.pointerType==='mouse') select(gallery.querySelector(':focus-visible'))
@@ -230,9 +237,32 @@ for(const image of document.querySelectorAll('img[alt=""]')){
   image.addEventListener('error',hide)
 }
 
+// Safari paints these below the fold mid-intro and drops frames. Hold them until it ends.
+const intro=document.querySelector('.explore')
+if(intro && motion.matches && !location.hash && performance.getEntriesByType('navigation')[0]?.type!=='back_forward'){
+  const held=[...document.querySelectorAll('.projects,.of-board')].filter(el=>el.getBoundingClientRect().top>innerHeight)
+  const show=()=>held.forEach(el=>el.style.visibility='')
+  held.forEach(el=>el.style.visibility='hidden')
+  addEventListener('scroll',show,{once:true,passive:true})
+  Promise.allSettled(intro.getAnimations().map(animation=>animation.finished)).then(show)
+}
+
+const clip=document.querySelector('video[data-autoplay]')
+if(clip && motion.matches && 'IntersectionObserver' in window){
+  let resume=true
+  new IntersectionObserver(entries=>{
+    if(entries.at(-1).isIntersecting){
+      if(resume) clip.play().catch(()=>{})
+    }else{
+      if(clip.played.length) resume=!clip.paused
+      clip.pause()
+    }
+  },{threshold:.5}).observe(clip)
+}
+
 // Start just below the viewport. Never re-blur content on exit, Back or a fast jump.
 if(motion.matches && 'IntersectionObserver' in window){
-  const targets='.work-head,.projects,.photos,.spain img,.campus img,.about-pair,.bio,.skills h2,footer h2,.story>*,.study>img,.gallery>*,.meetings img'
+  const targets='.projects,.photos,.spain img,.about-pair,.bio,.story>:not(h2),.study>img,.gallery>*,.meetings img'
   const observer=new IntersectionObserver(entries=>{
     for(const {target,isIntersecting,boundingClientRect} of entries){
       if(!isIntersecting) continue
@@ -256,4 +286,49 @@ if(motion.matches && 'IntersectionObserver' in window){
     if(target===gallery && CSS.supports('animation-timeline:view()')) continue
     observer.observe(target)
   }
+}
+
+function heldEntrance(item,distance,duration,delay=0){
+  const animation=item.animate([
+    {opacity:0,translate:`0 ${distance}px`,filter:'blur(6px)'},
+    {opacity:1,translate:'none',filter:'none'}
+  ],{duration,delay,easing:'cubic-bezier(.22,.7,.2,1)',fill:'backwards'})
+  animation.pause()
+  return animation
+}
+
+if(motion.matches && 'IntersectionObserver' in window){
+  const titles=new Map([...document.querySelectorAll('main h2,.of-head :is(h3,p),.music>p:not(.credits)')].map(title=>[title,heldEntrance(title,32,800)]))
+  let restored=performance.getEntriesByType('navigation')[0]?.type==='back_forward'
+  const observer=new IntersectionObserver(entries=>{
+    for(const {target,isIntersecting,boundingClientRect} of entries){
+      if(!isIntersecting) continue
+      observer.unobserve(target)
+      if(restored || boundingClientRect.bottom<0) titles.get(target).cancel()
+      else titles.get(target).play()
+    }
+    restored=false
+  },{rootMargin:'99999px 0px -10%'})
+  titles.forEach((_,title)=>observer.observe(title))
+  motion.addEventListener('change',()=>{
+    observer.disconnect()
+    titles.forEach(animation=>animation.cancel())
+  },{once:true})
+}
+
+const contact=document.querySelector('footer')
+if(contact && motion.matches && 'IntersectionObserver' in window){
+  const entrance=[...contact.children].map((item,i)=>heldEntrance(item,48,900,i*130))
+  const observer=new IntersectionObserver(([entry])=>{
+    if(!entry.isIntersecting) return
+    observer.disconnect()
+    entrance.forEach(animation=>animation.play())
+  },{rootMargin:'0px 0px -20%'})
+  observer.observe(contact.querySelector('h2'))
+  const finish=()=>{
+    observer.disconnect()
+    entrance.forEach(animation=>animation.cancel())
+  }
+  contact.addEventListener('focusin',finish,{once:true})
+  motion.addEventListener('change',finish,{once:true})
 }

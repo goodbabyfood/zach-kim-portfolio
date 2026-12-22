@@ -1,4 +1,7 @@
 /* Keep the original academy app layout on desktop. */
+*{-webkit-user-select:none!important;user-select:none!important}
+img{-webkit-touch-callout:none}
+[data-pointer] :focus-visible{outline:none!important}
 .portfolio-back{position:fixed;top:62px;left:16px;z-index:20;display:flex;align-items:center;gap:6px;background:#fffffff2;color:#1d1d1f;font:500 14px/1 -apple-system,BlinkMacSystemFont,Arial,sans-serif;min-height:44px;padding:0 18px;border-radius:30px;text-decoration:none;touch-action:manipulation}
 .portfolio-back:hover{text-decoration:underline}
 .portfolio-back svg{width:16px}

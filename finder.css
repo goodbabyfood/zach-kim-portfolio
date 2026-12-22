@@ -27,7 +27,7 @@
 .of-results{display:contents}
 .of-results>strong{display:none}
 .of-results a{grid-column:4}
-.of-results a.lit{box-shadow:0 0 0 2px #0071e386,0 5px 16px #24509714}
+.of-results a.lit{box-shadow:0 0 0 1px #14213d12,0 5px 16px #14213d24}
 .of-peel{position:absolute;top:14px;left:50%;transform:translateX(-50%);border-radius:30px;display:flex;align-items:center;justify-content:center;gap:7px;background:#fffe;white-space:nowrap;padding:0 16px;min-height:44px;font-size:.9375rem;font-weight:500;box-shadow:0 2px 10px #0002;z-index:2}
 .of-peel:hover{background:white;color:var(--focus)}
 .of-peel svg{width:17px}
@@ -46,8 +46,8 @@
 .of-product img{width:min(7cqw,74px);aspect-ratio:1;object-fit:contain;border-radius:10px;background:#ebedef}
 .of-product strong,.of-model strong{display:block;color:var(--ink);font-weight:600;font-size:1.08em;margin-bottom:4px;letter-spacing:-.015em}
 .of-product svg{margin:0 .6cqw 0 auto;width:17px;color:var(--ink)}
-.of-row.lit button,.of-model.lit{box-shadow:0 0 0 2px #0071e386,0 5px 16px #24509714}
-.of-node:hover,.of-product:hover,.of-model:hover{box-shadow:0 0 0 2px var(--focus),0 6px 20px #24509722}
+.of-row.lit button,.of-model.lit{box-shadow:0 0 0 1px #14213d12,0 5px 16px #14213d24}
+.of-node:hover,.of-product:hover,.of-model:hover{box-shadow:0 0 0 1px #14213d12,0 6px 20px #14213d2e}
 .of-foot{font-size:.875rem;padding:14px 0;line-height:1.4}
 .of-foot p{margin:0;color:#545860}
 .of-foot p:last-child{text-align:right}
@@ -96,7 +96,7 @@
 .of-view>div:has(i){height:min(100%,154.22cqw);width:min(100%,64.84cqh)}
 .of-view i{position:absolute;box-shadow:0 0 0 2px white,0 0 0 100vmax #0006}
 .of-compare{position:relative;width:100%;height:100%;overflow:hidden;--split:50%}
-.of-compare:focus-within{outline:2px solid var(--focus);outline-offset:-2px}
+.of-compare:has(:focus-visible){outline:2px solid var(--focus);outline-offset:-2px}
 .of-compare img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;transform:scale(1.8);transform-origin:50% 40%}
 .of-compare img+img{clip-path:inset(0 calc(50% + (50% - var(--split))/1.8) 0 0)}
 .of-compare:after{content:"";position:absolute;left:var(--split);top:0;height:100%;width:2px;background:white;pointer-events:none}
@@ -115,7 +115,7 @@
 .of-detail p{font-size:.9375rem}
 .of-choices{flex-wrap:wrap;gap:6px;margin-top:10px}
 .of-choices button{padding-inline:14px;background:var(--control)}
-.of-node[aria-expanded=true],.of-model[aria-expanded=true]{box-shadow:0 0 0 2px var(--focus)}
+.of-node[aria-expanded=true],.of-model[aria-expanded=true]{box-shadow:0 0 0 1px #14213d12,0 6px 20px #14213d2e}
 @media(prefers-reduced-motion:no-preference){
   .of-map,.of-info{animation:of-enter .25s ease-out}
   .of-inspect{animation:of-enter .2s ease-out}
